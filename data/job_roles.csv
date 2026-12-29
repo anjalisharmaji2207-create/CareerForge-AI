@@ -1,0 +1,5 @@
+role,required_skills,description
+AI/ML Engineer,"python, machine learning, deep learning, tensorflow, pytorch, sql, nlp","Build and deploy machine learning models and NLP pipelines."
+Data Analyst,"python, sql, excel, power bi, pandas, data visualization, statistics","Analyze datasets, build dashboards, and generate business insights."
+Python Backend Developer,"python, django, flask, fastapi, rest api, git, sql, docker","Develop scalable backend APIs and server-side logic."
+Frontend Web Developer,"html, css, javascript, react, git, responsive design, ui/ux","Build interactive and responsive user interfaces for web applications."
