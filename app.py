@@ -1,4 +1,4 @@
- import streamlit as st
+import streamlit as st
 from pypdf import PdfReader
 from modules.job_matcher import match_jobs, find_skill_gap
 from modules.project_recommender import recommend_projects
